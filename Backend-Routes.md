@@ -1,3 +1,3 @@
 ### Users
 - Signup
-  - POST `/api/users`
+  - POST -> `/api/users`
