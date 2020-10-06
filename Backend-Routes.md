@@ -15,21 +15,40 @@ Session
 Board Games
 ------
 - Trending Games
-  - GET `/api/boardgames/trending`
+  - GET `/api/games/trending`
 - Single Game
-  - GET `/api/boardgames/:id`
+  - GET `/api/games/:id`
 - Games by Search Term
-  - GET `/api/boardgames/:searchterm`
+  - GET `/api/games/:searchterm`
 - Games for sale
-  - GET `/api/boardgames/sale`
-  - GET `/api/boardgames/sale/:searchterm`
-  - POST `/api/boardgames/sale`
-  - PATCH `/api/boardgames/sale/:gameinstanceid`
+  - GET `/api/games/sale`
+  - GET `/api/games/sale/:searchterm`
+  - POST `/api/games/sale`
+  - PATCH `/api/games/sale/:gameinstanceid`
 - Games for trade
-  - GET `/api/boardgames/trade`
-  - GET `/api/boardgames/trade?title=:searchterm`
-  - PATCH `/api/boardgames/trade/:gameinstanceid`
+  - GET `/api/games/trade`
+  - GET `/api/games/trade?title=:searchterm`
+  - PATCH `/api/games/trade/:gameinstanceid`
 - Games for borrow
-  - GET `/api/boardgames/borrow`
-  - GET `/api/boardgames/borrow?title=:searchterm`
-  - PATCH `/api/boardgames/borrow/:gameinstanceid`
+  - GET `/api/games/borrow`
+  - GET `/api/games/borrow?title=:searchterm`
+  - PATCH `/api/games/borrow/:gameinstanceid`
+
+Categories
+-------
+- Games by Category
+  - GET `/api/category`
+- Games by publisher
+
+Publisher
+------
+- Games by Publisher
+  - GET `/api/publisher`
+Designer
+------
+- Games by Designer
+  - GET `/api/designer`
+Mechanics
+------
+- Games by Mechanic
+  - GET `/api/mechanic`
