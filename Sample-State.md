@@ -94,3 +94,14 @@
      }
 ```
 }
+  - session {
+```
+  1: {
+      username: 'emailaddress@ggmail.com',
+      user_id: 1,
+     }
+  2: {
+      username: 'demo@gameshare.com',
+      user_id: 2,
+     }
+```
