@@ -1,7 +1,7 @@
 # MVP List
 
 Alt-H2 New Account Creation, Login, and Demo Login (completed)
-
+------
 * Users can create a new account with validation for required information.
 * Returning users may login with front end and back end validators.
 * Users can logout if they choose.
