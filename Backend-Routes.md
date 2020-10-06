@@ -23,9 +23,13 @@ Board Games
 - Games for sale
   - GET `/api/boardgames/sale`
   - GET `/api/boardgames/sale/:searchterm`
+  - POST `/api/boardgames/sale`
+  - PATCH `/api/boardgames/sale/:gameinstanceid`
 - Games for trade
   - GET `/api/boardgames/trade`
   - GET `/api/boardgames/trade?title=:searchterm`
+  - PATCH `/api/boardgames/trade/:gameinstanceid`
 - Games for borrow
   - GET `/api/boardgames/borrow`
   - GET `/api/boardgames/borrow?title=:searchterm`
+  - PATCH `/api/boardgames/borrow/:gameinstanceid`
