@@ -1,6 +1,6 @@
 # MVP List
 
-### New Account Creation, Login, and Demo Login (completed)
+Alt-H2 New Account Creation, Login, and Demo Login (completed)
 ------
 
 * Users can create a new account with validation for required information.
