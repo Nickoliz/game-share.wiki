@@ -44,10 +44,12 @@ Publisher
 ------
 - Games by Publisher
   - GET `/api/publisher`
+
 Designer
 ------
 - Games by Designer
   - GET `/api/designer`
+
 Mechanics
 ------
 - Games by Mechanic
