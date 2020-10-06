@@ -21,7 +21,8 @@ Search Functionality (Estimated Completion: Friday, October 9th)
 * Users can search by games listed by for sale, trade, or borrow.
 
 
-Alt-H2 Game Condition (Estimated Completion: Tuesday, October 13th)
+Game Condition (Estimated Completion: Tuesday, October 13th)
+------
 
 * Users can list game board condition (wear and tear).
 * Users can list provide a description of the condition.
