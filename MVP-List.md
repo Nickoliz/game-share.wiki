@@ -28,7 +28,7 @@ Game Condition (Estimated Completion: Tuesday, October 13th)
 * Users can list provide a description of the condition.
 
 Bonus
-======
+------
 
 #### Kickstarter
 - Kickstarter is a big niche in the board gaming community
