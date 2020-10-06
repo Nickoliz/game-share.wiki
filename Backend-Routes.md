@@ -1,11 +1,31 @@
-### Users
+Users
+-------
 - Sign up
   - POST `/api/users`
 
-### Session
+Session
+-------
 - Log in
   - POST `/api/session`
 - Logout
   - DELETE `/api/session`
 - Current user
   - GET `/api/session/current`
+
+Board Games
+------
+- Trending Games
+  - GET `/api/boardgames/trending`
+- Single Game
+  - GET `/api/boardgames/:id`
+- Games by Search Term
+  - GET `/api/boardgames/:searchterm`
+- Games for sale
+  - GET `/api/boardgames/sale`
+  - GET `/api/boardgames/sale/:searchterm`
+- Games for trade
+  - GET `/api/boardgames/trade`
+  - GET `/api/boardgames/trade?title=:searchterm`
+- Games for borrow
+  - GET `/api/boardgames/borrow`
+  - GET `/api/boardgames/borrow?title=:searchterm`
