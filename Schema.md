@@ -3,4 +3,4 @@
   - Ratings
   - Reviews
 
-<img src=https://i.imgur.com/Zmn8I9f.png align=center alt=game-share-logo/>
+<img src=https://i.imgur.com/XWL7VUt.png alt=game-share-logo/>
