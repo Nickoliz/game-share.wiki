@@ -26,3 +26,10 @@ Game Condition (Estimated Completion: Tuesday, October 13th)
 
 * Users can list game board condition (wear and tear).
 * Users can list provide a description of the condition.
+
+Bonus
+======
+
+#### Kickstarter
+- Kickstarter is a big niche in the board gaming community
+- This feature will provide a list of all active Kickstarter campaigns for board games.
