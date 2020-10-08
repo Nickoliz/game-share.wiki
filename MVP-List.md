@@ -7,7 +7,7 @@ New Account Creation, Login, and Demo Login (completed)
 * Returning users may login with front end and back end validators.
 * Users can logout if they choose.
 
-Buy, Sell, Trade, or Borrow Board Games (Estimated Completion: Thursday, October 8th)
+Buy, Sell, Trade, or Borrow Board Games (Estimated Completion: Wednesday, October 14th)
 ------
 
 * Users can have a collection of games they are offering to sell, trade or borrow.
