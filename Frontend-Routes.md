@@ -23,6 +23,22 @@ The following will render in the App between NavBar and Footer:
 * /boardgames/:category
   * Displays a grid of board games by category
 
+*/boardgames/collection/:user_id
+  * Displays the users board game collection
+*/boardgames/collection/:user_id/sale
+  * Displays users board games listed for sale
+*/boardgames/collection/:user_id/trade
+  * Displays users board games listed for trade
+*/boardgames/collection/:user_id/borrow
+  * Displays users board games listed available to borrow
+*/atlas/trending
+  * Displays top 30 trending board games
+*/atlas/popular
+  * Displays top 30 most popular board games
+*/atlas/reddit
+  * Displays the top 30 most discussed board games on Reddit in the last 7 days
+*/atlas/boardgame/:id
+  * Displays the board game page for specific board game by id from Board Game Atlas API.
 * /user/:id
   * Displays user details and information on collections
 
