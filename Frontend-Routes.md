@@ -42,13 +42,13 @@ The following will render in the App between NavBar and Footer:
 ## Boardgame Atlas API
 _External API for board game information_
 
-*/atlas/trending
+* /atlas/trending
   * Displays top 30 trending board games
-*/atlas/popular
+* /atlas/popular
   * Displays top 30 most popular board games
-*/atlas/reddit
+* /atlas/reddit
   * Displays the top 30 most discussed board games on Reddit in the last 7 days
-*/atlas/boardgame/:id
+* /atlas/boardgame/:id
   * Displays the board game page for specific board game by id from Board Game Atlas API.
 * /user/:id
   * Displays user details and information on collections
