@@ -8,19 +8,19 @@ The app components will have the following structure:
 
 The following will render in the App between NavBar and Footer:
 
-**Homepage
+##Homepage
 * /
   * Homepage Component
 
-**Login
+##Login
 * /login
   * Login Component
 
-**Signup
+##Signup
 * /signup
   * Signup Component
 
-**Boardgames
+##Boardgames
 * /boardgames/:id
   * Displays single board game page
 
@@ -36,8 +36,8 @@ The following will render in the App between NavBar and Footer:
 */boardgames/collection/:user_id/borrow
   * Displays users board games listed available to borrow
 
-**Boardgame Atlas API
-*External API for board game information*
+##Boardgame Atlas API
+_External API for board game information_
 
 */atlas/trending
   * Displays top 30 trending board games
@@ -52,4 +52,6 @@ The following will render in the App between NavBar and Footer:
 * /user/:id/collection
   - Displays a grid of board games in users collection
 
-
+##Offer
+*/offer/:username/:id
+  * Offer page for :username's instance of board game (:id)
