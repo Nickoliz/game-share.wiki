@@ -29,10 +29,13 @@ The following will render in the App between NavBar and Footer:
 
 */boardgames/collection/:user_id
   * Displays the users board game collection
+
 */boardgames/collection/:user_id/sale
   * Displays users board games listed for sale
+
 */boardgames/collection/:user_id/trade
   * Displays users board games listed for trade
+
 */boardgames/collection/:user_id/borrow
   * Displays users board games listed available to borrow
 
