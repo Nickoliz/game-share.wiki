@@ -41,6 +41,7 @@ The following will render in the App between NavBar and Footer:
   * Displays the board game page for specific board game by id from Board Game Atlas API.
 * /user/:id
   * Displays user details and information on collections
-
 * /user/:id/collection
   - Displays a grid of board games in users collection
+
+
